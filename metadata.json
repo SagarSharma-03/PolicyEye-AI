@@ -1,0 +1,5 @@
+{
+  "name": "PolicyLens AI",
+  "description": "An autonomous multi-agent system for data policy compliance, rule extraction, and transaction monitoring.",
+  "requestFramePermissions": []
+}
